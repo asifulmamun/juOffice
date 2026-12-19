@@ -31,7 +31,7 @@ Route::middleware('auth')->group(function () {
 
 
 Route::middleware('auth', 'verified')->prefix('user')->group(function() {
-    Route::get('/dashboard', [UserController::class, 'index'])->name('dashboard');
+    Route::get('/dashboard', [UserController::class, 'index'])->name('user.dashboard');
 });
 
 require __DIR__.'/auth.php';
